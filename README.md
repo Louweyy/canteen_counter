@@ -37,7 +37,7 @@ The cashier name is optional.
 
 ## Progress
 
-- [ ] M1. Plan
+- [X] M1. Plan
 - [ ] M2. First app
 - [ ] M3. Variables and math
 - [ ] M4. Conditions
